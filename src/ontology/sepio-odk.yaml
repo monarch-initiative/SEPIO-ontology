@@ -2,6 +2,9 @@ id: sepio
 title: "Ontology for scientific evidence and provenance information"
 github_org: monarch-initiative
 repo: SEPIO-ontology
+git_main_branch: master
+workflows:
+  - qc
 report_fail_on: none
 export_formats:
   - owl
@@ -16,6 +19,7 @@ import_group:
     - id: bfo
     - id: cob
 robot_java_args: '-Xmx8G'
-robot_report:
-  ensure_owl2dl_profile: FALSE
-  fail_on: ERROR
+robot:
+  report:
+    ensure_owl2dl_profile: FALSE
+    fail_on: ERROR

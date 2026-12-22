@@ -457,7 +457,7 @@ AnnotationAssertion(oboInOwl:inSubset obo:RO_0002353 <http://purl.obolibrary.org
 AnnotationAssertion(rdfs:label obo:RO_0002353 "output of"@en)
 SubObjectPropertyOf(obo:RO_0002353 obo:RO_0000056)
 
-# Object Property: obo:RO_0002614 (is evidence with support from)
+# Object Property: obo:RO_0002614 (is_evidence_with_support_from)
 
 AnnotationAssertion(obo:IAO_0000115 obo:RO_0002614 "A relationship between a piece of evidence and an entity that plays a role in supporting that evidence.")
 AnnotationAssertion(obo:IAO_0000118 obo:RO_0002614 "is_evidence_supported_by"@en)
